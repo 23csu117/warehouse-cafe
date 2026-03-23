@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact [NAME] for reservations, WhatsApp, phone and location." />
+  <title>[NAME] | Contact</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="header-wrapper">
+    <a class="logo" href="index.html">[NAME]</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div id="hamburger" class="hamburger"><span></span><span></span><span></span></div>
+    <div id="mobileMenu" class="mobile-menu hide"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="events.html">Events</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+  </header>
+
+  <section class="section cta-section">
+    <div class="cta-content">
+      <p class="subtitle">Get in touch</p>
+      <h2>Contact & Location</h2>
+      <p class="fadeUp">Reserve your table through WhatsApp or phone, then step into the scene.</p>
+    </div>
+  </section>
+
+  <main id="contact">
+    <section class="section fadeUp" style="display:grid;grid-template-columns:1fr 1fr;gap:2rem;">
+      <div class="glass-card">
+        <h2>Club Contact</h2>
+        <p>Phone: <a href="tel:[NUMBER]">[NUMBER]</a></p>
+        <p>WhatsApp: <a href="https://wa.me/[WHATSAPP]" target="_blank">[WHATSAPP]</a></p>
+        <p>Address: [FULL ADDRESS]</p>
+        <p>Hours: [OPENING HOURS]</p>
+        <p>Instagram: <a href="https://instagram.com/[INSTAGRAM]" target="_blank">@[INSTAGRAM]</a></p>
+        <a id="whatsapp" class="btn btn-whatsapp" href="https://wa.me/[WHATSAPP]?text=Hi%20I%20would%20like%20a%20reservation" target="_blank">Message on WhatsApp</a>
+      </div>
+      <div class="glass-card">
+        <h2>Open/Closed now</h2>
+        <p id="openStatus" style="font-size:1.25rem;line-height:1.5;letter-spacing:0.05em;">Checking hours…</p>
+        <div style="margin-top:1rem;overflow:hidden;border-radius:16px;border:1px solid rgba(255,255,255,.1);">
+          <iframe src="https://maps.google.com/maps?q=[FULL ADDRESS]&output=embed" width="100%" height="320" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid"><div><h3>[NAME]</h3><p>[FULL ADDRESS]</p><p>[CITY, STATE] • [NUMBER]</p></div><div><h3>Quick</h3><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="events.html">Events</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><div><h3>Connect</h3><a href="https://instagram.com/[INSTAGRAM]" target="_blank">Instagram</a><a href="tel:[NUMBER]">Call: [NUMBER]</a><a href="https://wa.me/[WHATSAPP]" target="_blank">WhatsApp</a></div></div>
+    <div class="footer-bottom">© <span id="currentYear"></span> [NAME]. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/scripts.js"></script>
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+    const statusEl = document.getElementById('openStatus');
+    const now = new Date();
+    const hour = now.getHours();
+    const open = (hour >= 18 || hour < 3); // example night hours
+    statusEl.textContent = open ? 'We are open now — come through!' : 'Currently closed. Opens at 18:00.';
+  </script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="[NAME] nightlife menu. Premium food and drinks for VIP experience." />
+  <title>[NAME] | Menu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="header-wrapper">
+    <a class="logo" href="index.html">[NAME]</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div id="hamburger" class="hamburger"><span></span><span></span><span></span></div>
+    <div id="mobileMenu" class="mobile-menu hide"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="events.html">Events</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+  </header>
+
+  <section class="section cta-section">
+    <div class="cta-content">
+      <p class="subtitle">Curated for taste</p>
+      <h2>Menu</h2>
+      <p class="fadeUp" style="color:#ddd;">Select from signature dishes and handcrafted drinks, made to match the nightclub mood.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section fadeUp" id="food">
+      <div class="section-title"></div>
+      <h2>Food Menu</h2>
+      <div class="tabs">
+        <button class="tab-btn active" data-target="foodList">Food</button>
+        <button class="tab-btn" data-target="drinksList">Drinks</button>
+      </div>
+      <div id="foodList" class="tab-content active">
+        <article class="glass-card" style="margin-bottom:0.9rem;"><h4>Truffle Wagyu Sliders - ₹1150</h4><p>Mini wagyu sliders with truffle mayo, smoked onion & gold leaf.</p></article>
+        <article class="glass-card" style="margin-bottom:0.9rem;"><h4>Black Garlic Chilled Prawn - ₹950</h4><p>Ocean prawn, black garlic aioli, pickled lotus root, citrus garnish.</p></article>
+        <article class="glass-card" style="margin-bottom:0.9rem;"><h4>Seared Angus Steak Bites - ₹1250</h4><p>Prime steak with chimichurri and smoked paprika crumbs.</p></article>
+      </div>
+      <div id="drinksList" class="tab-content">
+        <article class="glass-card" style="margin-bottom:0.9rem;"><h4>Neon Ember - ₹900</h4><p>Tequila, blood orange, jalapeño, ionic ice.</p></article>
+        <article class="glass-card" style="margin-bottom:0.9rem;"><h4>Crimson Velvet - ₹1050</h4><p>Vodka, elderflower, raspberry infusion, silver finish.</p></article>
+        <article class="glass-card" style="margin-bottom:0.9rem;"><h4>Midnight Mirage - ₹1100</h4><p>Single malt, charcoal, peach liqueur, smoked rosemary.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><h3>[NAME]</h3><p>[FULL ADDRESS]</p><p>[CITY, STATE] • [PHONE]</p></div>
+      <div><h3>Links</h3><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="events.html">Events</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+      <div><h3>Social</h3><a href="https://instagram.com/[INSTAGRAM]" target="_blank">Instagram</a><a href="tel:[NUMBER]">Call: [NUMBER]</a><a href="https://wa.me/[WHATSAPP]" target="_blank">WhatsApp</a></div>
+    </div>
+    <div class="footer-bottom">© <span id="currentYear"></span> [NAME]. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/scripts.js"></script>
+  <script>document.getElementById('currentYear').textContent = new Date().getFullYear();</script>
+</body>
+</html>

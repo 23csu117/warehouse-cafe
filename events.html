@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Upcoming events at [NAME] - DJ nights, theme parties, and premium experiences." />
+  <title>[NAME] | Events</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="header-wrapper">
+    <a class="logo" href="index.html">[NAME]</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div id="hamburger" class="hamburger"><span></span><span></span><span></span></div>
+    <div id="mobileMenu" class="mobile-menu hide"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="events.html">Events</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+  </header>
+
+  <section class="section cta-section">
+    <div class="cta-content">
+      <p class="subtitle">Don’t miss</p>
+      <h2>Upcoming Events</h2>
+    </div>
+  </section>
+
+  <main>
+    <section class="section fadeUp" style="gap:1rem;display:grid;grid-template-columns:repeat(3,1fr);">
+      <article class="glass-card">
+        <h3>Friday: International DJ Night</h3>
+        <p><strong>Date:</strong> Friday, 08:00 PM</p>
+        <p>Global beats take center stage with artist lineup from London and Ibiza. Reserve a VIP table via WhatsApp.</p>
+        <a class="btn btn-whatsapp" href="https://wa.me/[WHATSAPP]?text=Hi%20I%20want%20to%20RSVP%20for%20International%20DJ%20Night" target="_blank">RSVP on WhatsApp</a>
+      </article>
+      <article class="glass-card">
+        <h3>Saturday: Neon Underground Party</h3>
+        <p><strong>Date:</strong> Saturday, 09:00 PM</p>
+        <p>Dark aesthetic, neon lounges, and a progressive techno journey until dawn.</p>
+        <a class="btn btn-whatsapp" href="https://wa.me/[WHATSAPP]?text=Hi%20I%20want%20to%20RSVP%20for%20Neon%20Underground%20Party" target="_blank">RSVP on WhatsApp</a>
+      </article>
+      <article class="glass-card">
+        <h3>Sunday: Champagne Chill Brunch</h3>
+        <p><strong>Date:</strong> Sunday, 3:00 PM</p>
+        <p>Daytime luxury lounge with bubbly tales and lounge acoustics.</p>
+        <a class="btn btn-whatsapp" href="https://wa.me/[WHATSAPP]?text=Hi%20I%20want%20to%20RSVP%20for%20Champagne%20Chill%20Brunch" target="_blank">RSVP on WhatsApp</a>
+      </article>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid">
+      <div><h3>[NAME]</h3><p>[FULL ADDRESS]</p><p>[CITY, STATE] • [NUMBER]</p></div>
+      <div><h3>Quick Links</h3><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="events.html">Events</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+      <div><h3>Social</h3><a href="https://instagram.com/[INSTAGRAM]" target="_blank">Instagram</a><a href="tel:[NUMBER]">Call: [NUMBER]</a><a href="https://wa.me/[WHATSAPP]" target="_blank">WhatsApp</a></div>
+    </div>
+    <div class="footer-bottom">© <span id="currentYear"></span> [NAME]. All rights reserved.</div>
+  </footer>
+
+  <script src="assets/scripts.js"></script>
+  <script>document.getElementById('currentYear').textContent = new Date().getFullYear();</script>
+</body>
+</html>

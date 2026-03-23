@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Gallery of [NAME] nightclub - premium light effects and VIP moments." />
+  <title>[NAME] | Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <header class="header-wrapper">
+    <a class="logo" href="index.html">[NAME]</a>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="events.html">Events</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div id="hamburger" class="hamburger"><span></span><span></span><span></span></div>
+    <div id="mobileMenu" class="mobile-menu hide"><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="events.html">Events</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div>
+  </header>
+
+  <section class="section cta-section">
+    <div class="cta-content">
+      <p class="subtitle">Every moment</p>
+      <h2>Gallery</h2>
+      <p class="fadeUp">Visual scenes from legendary nights, curated for maximum intensity.</p>
+    </div>
+  </section>
+
+  <main>
+    <section class="section fadeUp">
+      <div class="masonry-grid">
+        <img class="lightbox-img" src="assets/img/gallery1.jpg" alt="DJ booth lights" />
+        <img class="lightbox-img" src="assets/img/gallery2.jpg" alt="VIP x and lounge" />
+        <img class="lightbox-img" src="assets/img/gallery3.jpg" alt="Crowd in motion" />
+        <img class="lightbox-img" src="assets/img/gallery4.jpg" alt="Cocktail service" />
+        <img class="lightbox-img" src="assets/img/gallery5.jpg" alt="Stage set" />
+        <img class="lightbox-img" src="assets/img/gallery6.jpg" alt="Happy guests" />
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-grid"><div><h3>[NAME]</h3><p>[FULL ADDRESS]</p><p>[CITY, STATE] • [NUMBER]</p></div><div><h3>Site</h3><a href="index.html">Home</a><a href="menu.html">Menu</a><a href="events.html">Events</a><a href="gallery.html">Gallery</a><a href="contact.html">Contact</a></div><div><h3>Follow</h3><a href="https://instagram.com/[INSTAGRAM]" target="_blank">Instagram</a><a href="tel:[NUMBER]">Call: [NUMBER]</a><a href="https://wa.me/[WHATSAPP]" target="_blank">WhatsApp</a></div></div>
+    <div class="footer-bottom">© <span id="currentYear"></span> [NAME]. All rights reserved.</div>
+  </footer>
+
+  <div id="lightbox" style="position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(0,0,0,0.83);z-index:2000;" onclick="this.style.display='none'"><img src="" alt="" style="max-width:90%;max-height:90%;border-radius:16px;box-shadow:0 0 45px rgba(0,0,0,.85);" /></div>
+
+  <script src="assets/scripts.js"></script>
+  <script>
+    document.getElementById('currentYear').textContent = new Date().getFullYear();
+    const lightbox = document.getElementById('lightbox');
+    const lightImage = lightbox.querySelector('img');
+    document.querySelectorAll('.lightbox-img').forEach(img=> img.addEventListener('click', e => { e.stopPropagation(); lightImage.src = img.src; lightImage.alt = img.alt; lightbox.style.display='flex'; }));
+    window.addEventListener('keydown', (e)=>{if(e.key==='Escape') lightbox.style.display='none';});
+  </script>
+</body>
+</html>
